@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ANTLRGenerationPreferences">
+    <option name="perGrammarGenerationSettings">
+      <list>
+        <PerGrammarGenerationSettings>
+          <option name="fileName" value="$PROJECT_DIR$/src/CssParser.g4" />
+          <option name="autoGen" value="true" />
+          <option name="outputDir" value="C:\Users\LENOVO\IdeaProjects\untitled6\src" />
+          <option name="libDir" value="C:\Users\LENOVO\IdeaProjects\untitled6\src" />
+          <option name="encoding" value="" />
+          <option name="pkg" value="gen" />
+          <option name="language" value="" />
+          <option name="generateVisitor" value="true" />
+        </PerGrammarGenerationSettings>
+        <PerGrammarGenerationSettings>
+          <option name="fileName" value="$PROJECT_DIR$/src/antlr/Filelexer.g4" />
+          <option name="autoGen" value="true" />
+          <option name="outputDir" value="D:\three\untitled6\src" />
+          <option name="libDir" value="D:\three\untitled6\src" />
+          <option name="encoding" value="" />
+          <option name="pkg" value="" />
+          <option name="language" value="" />
+          <option name="generateVisitor" value="true" />
+        </PerGrammarGenerationSettings>
+        <PerGrammarGenerationSettings>
+          <option name="fileName" value="$PROJECT_DIR$/src/antlr/Fileparser.g4" />
+          <option name="autoGen" value="true" />
+          <option name="outputDir" value="D:\three\untitled6\src" />
+          <option name="libDir" value="D:\three\untitled6\src" />
+          <option name="encoding" value="" />
+          <option name="pkg" value="" />
+          <option name="language" value="" />
+          <option name="generateVisitor" value="true" />
+        </PerGrammarGenerationSettings>
+        <PerGrammarGenerationSettings>
+          <option name="fileName" value="$PROJECT_DIR$/src/Antlr/Filelexer.g4" />
+          <option name="autoGen" value="true" />
+          <option name="outputDir" value="G:\untitled6\src" />
+          <option name="libDir" value="G:\untitled6\src" />
+          <option name="encoding" value="" />
+          <option name="pkg" value="" />
+          <option name="language" value="" />
+          <option name="generateVisitor" value="true" />
+        </PerGrammarGenerationSettings>
+        <PerGrammarGenerationSettings>
+          <option name="fileName" value="$PROJECT_DIR$/src/Antlr/Fileparser.g4" />
+          <option name="autoGen" value="true" />
+          <option name="outputDir" value="G:\untitled6\src" />
+          <option name="libDir" value="G:\untitled6\src" />
+          <option name="encoding" value="" />
+          <option name="pkg" value="" />
+          <option name="language" value="" />
+          <option name="generateVisitor" value="true" />
+        </PerGrammarGenerationSettings>
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="20" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

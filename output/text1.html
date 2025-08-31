@@ -1,0 +1,53 @@
+<div class='import-statement'>import Component, OnInit from '@angular/core'</div>
+<div class='import-statement'>import ProductService from '../services/product.service'</div>
+<div class='import-statement'>import ActivatedRoute from '@angular/router'</div>
+<div class='import-statement'>import Product from '../models/product.model'</div>
+<div class="component">
+  <div id="app-product-details"></div>
+  <div id="app-product-details"></div>
+  <div id="app-produ"></div>
+  <div id="app-produ"></div>
+  <div id="app-produ"></div>
+  <div id="app"></div>
+  <div *ngIf="product" class="product-details"><h2>{{ productT.namee }}</h2><img src="product.image" alt="Product Image"/></div>
+  <style>
+
+Style<div class='rule'><span class='selectors'>product-container</span> {<div class='declaration'><span class='property'>display</span>: <span class='term-identifier'>flex</span>;</div>
+<div class='declaration'><span class='property'>flex-wrap</span>: <span class='term-identifier'>wrap</span>;</div>
+<div class='declaration'><span class='property'>justify-content</span>: <span class='term-identifier'>center</span>;</div>
+<div class='declaration'><span class='property'>gap</span>: <span class='term-number'>20px</span>;</div>}</div>
+<div class='rule'><span class='selectors'>product-card</span> {<div class='declaration'><span class='property'>border</span>: <span class='term-number'>1px</span> <span class='term-identifier'>solid</span> <span class='term-color' style='color:#c'>#c</span> <span class='term-identifier'>cc</span>;</div>
+<div class='declaration'><span class='property'>padding</span>: <span class='term-number'>20px</span>;</div>
+<div class='declaration'><span class='property'>width</span>: <span class='term-number'>200px</span>;</div>
+<div class='declaration'><span class='property'>text-align</span>: <span class='term-identifier'>center</span>;</div>
+<div class='declaration'><span class='property'>box-shadow</span>: <span class='term-number'>2px</span> <span class='term-number'>2px</span> <span class='term-number'>5px</span> <span class='function-call'>rgba(<span class='term-number'>0</span>, <span class='term-number'>0</span>, <span class='term-number'>0</span>, <span class='term-number'>0.2</span>)</span>;</div>
+<div class='declaration'><span class='property'>border-radius</span>: <span class='term-number'>8px</span>;</div>
+<div class='declaration'><span class='property'>transition</span>: <span class='term-identifier'>transform</span> <span class='term-number'>0.3s</span> <span class='term-identifier'>ease</span>;</div>}</div>
+<div class='rule'><span class='selectors'>product-card:hover</span> {<div class='declaration'><span class='property'>transform</span>: <span class='function-call'>scale(<span class='term-number'>1.05</span>)</span>;</div>}</div>
+<div class='rule'><span class='selectors'>product-cardimg</span> {<div class='declaration'><span class='property'>max-width</span>: <span class='term-number'>100%</span>;</div>
+<div class='declaration'><span class='property'>height</span>: <span class='term-identifier'>auto</span>;</div>
+<div class='declaration'><span class='property'>border-radius</span>: <span class='term-number'>8px</span>;</div>}</div>
+<div class='rule'><span class='selectors'>product-cardh2</span> {<div class='declaration'><span class='property'>margin-top</span>: <span class='term-number'>10px</span>;</div>
+<div class='declaration'><span class='property'>color</span>: <span class='term-color' style='color:#3'>#3</span> <span class='term-number'>33</span>;</div>}</div>
+<div class='rule'><span class='selectors'>product-cardp</span> {<div class='declaration'><span class='property'>margin-bottom</span>: <span class='term-number'>10px</span>;</div>
+<div class='declaration'><span class='property'>color</span>: <span class='term-color' style='color:#6'>#6</span> <span class='term-number'>66</span>;</div>
+<div class='declaration'><span class='property'>font-size</span>: <span class='term-number'>1.2rem</span>;</div>}</div>
+<div class='rule'><span class='selectors'>product-cardbutton</span> {<div class='declaration'><span class='property'>background-color</span>: <span class='term-color' style='color:#0'>#0</span> <span class='term-number'>07</span> <span class='term-identifier'>bff</span>;</div>
+<div class='declaration'><span class='property'>color</span>: <span class='term-identifier'>white</span>;</div>
+<div class='declaration'><span class='property'>padding</span>: <span class='term-number'>10px</span> <span class='term-number'>20px</span>;</div>
+<div class='declaration'><span class='property'>border</span>: <span class='term-identifier'>none</span>;</div>
+<div class='declaration'><span class='property'>border-radius</span>: <span class='term-number'>5px</span>;</div>
+<div class='declaration'><span class='property'>cursor</span>: <span class='term-identifier'>pointer</span>;</div>
+<div class='declaration'><span class='property'>transition</span>: <span class='term-identifier'>background-color</span> <span class='term-number'>0.3s</span> <span class='term-identifier'>ease</span>;</div>}</div>
+<div class='rule'><span class='selectors'>product-cardbutton:hover</span> {<div class='declaration'><span class='property'>background-color</span>: <span class='term-color' style='color:#0'>#0</span> <span class='term-number'>056</span> <span class='term-identifier'>b3</span>;</div>}</div>
+</style>
+</div>
+<div class='exported-class'><b>export class ProductDetailsComponent</b> implements OnInit {<br>&nbsp;&nbsp;<div class='optional-prop'>product?: <i>Product</i></div><br>&nbsp;&nbsp;<div class='constructor'>
+<span class='param'>service</span> <span class='param'>route</span> </div><br>&nbsp;&nbsp;<div class='method'>
+<div class='method-name'>ngOnInit</div>
+<div class='parameters'></div>
+<div class='body'><div class='block'>
+<div class='const-declaration'>const id = <span class='unary'>+<span class='this'>this.route.snapshot.params</span></span></div>
+<div class='assign'>product = <span class='this'>this.service.getById</span></div>
+</div></div>
+</div><br>}</div>

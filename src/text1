@@ -1,0 +1,83 @@
+import { Component, OnInit } from '@angular/core';
+import { ProductService } from '../services/product.service';
+import { ActivatedRoute } from '@angular/router';
+import { Product } from '../models/product.model';
+
+@Component({
+  selector: 'app-product-details',
+  selector: 'app-product-details',
+  selector: 'app-produ',
+  selector: 'app-produ',
+  selector: 'app-produ',
+  selector: 'app',
+  template: <div *ngIf="product" class="product-details">
+  <h2>{{ productT.namee }}</h2>
+  <img [src]="product.image" alt="Product Image">
+  <button routerLink="/products">Back</button>
+</div> ,
+Styles:
+product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+product-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* ظل خفيف */
+  border-radius: 8px; /* حواف دائرية */
+  transition: transform 0.3s ease; /* تأثير تحويم */
+}
+
+product-card:hover {
+    transform: scale(1.05);
+}
+
+
+product-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px; /* حواف دائرية للصورة */
+
+}
+
+product-card h2 {
+  margin-top: 10px;
+  color: #333; /* لون العنوان */
+}
+
+product-card p {
+  margin-bottom: 10px;
+  color: #666;
+  font-size: 1.2rem;
+
+}
+
+product-card button {
+  background-color: #007bff; /* لون أزرق */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* تأثير تحويم */
+}
+
+product-card button:hover {
+  background-color: #0056b3; /* لون أزرق داكن */
+}
+
+})
+export class ProductDetailsComponent implements OnInit {
+  product?: Product;
+
+  constructor(private service: ProductService, private route: ActivatedRoute) {}
+  ngOnInit() {
+    const id = +this.route.snapshot.params['id'];
+    product = this.service.getById(id);
+  }
+}

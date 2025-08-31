@@ -1,0 +1,106 @@
+import { Component, FakeService } from '@angular/core';
+import { Product } from '../models/invalid.model';
+import { ProductService } from '../services/product.service';
+import { ActivatedRoute, Router } from '@angular/router';
+
+@Component({
+  selector: 'app-product-form',
+    selector: 'app-product-details',
+    selector: 'app-produ',
+    selector: 'app-produ',
+    selector: 'app-produ',
+    selector: 'app',
+  template:
+<div class="form-container">
+<div class="form-container">
+ <h2>{{ productt.namee }}</h2>
+  <h2>{{ isEdit ? 'Edit' : 'Add' }} Product</h2>
+  <form (ngSubmit)="submitForm()">
+    <input [(ngModel)]="producttt.name" name="name" placeholder="Name" required >
+    <input [(ngModel)]="productt.price" name="price" type="number" placeholder="Price" required >
+    <input [(ngModel)]="product.image" name="image" placeholder="Image URL" required >
+    <textarea [(ngModel)]="product.description" name="description" placeholder="Description"></textarea>
+    <button type="submit">{{ isEdit ? 'Update' : 'Add' }}</button>
+  </form>
+
+</div>
+,
+Styles :
+product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+product-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 200px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* ظل خفيف */
+  border-radius: 8px; /* حواف دائرية */
+  transition: transform 0.3s ease; /* تأثير تحويم */
+}
+
+product-card:hover {
+    transform: scale(1.05);
+}
+
+
+product-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px; /* حواف دائرية للصورة */
+
+}
+
+product-card h2 {
+  margin-top: 10px;
+  color: #333; /* لون العنوان */
+}
+
+product-card p {
+  margin-bottom: 10px;
+  color: #666;
+
+  font-size: 1.2rem;
+
+}
+
+product-card button {
+  background-color: #007bff; /* لون أزرق */
+  color: white;
+  color: red;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* تأثير تحويم */
+}
+
+product-card button:hover {
+  background-color: #0056b3; /* لون أزرق داكن */
+}
+
+})
+  ngOnInit() {
+    const id = this.route.snapshot.params['id'];
+    if (id) {
+      const existing = this.service.getById(+id);
+      if (existing) {
+        this.product = "...existing ";
+        this.isEdit = true;
+      }
+    }
+  }
+
+  submitForm() {
+    if (this.isEdit) {
+      this.service.update(this.product);
+    } else {
+      this.service.add(this.product);
+    }
+  }
+}
